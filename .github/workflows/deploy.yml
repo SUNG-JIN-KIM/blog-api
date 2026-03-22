@@ -54,5 +54,5 @@ jobs:
               -Dspring.datasource.url=${{ secrets.DB_URL }} \
               -Dspring.datasource.username=${{ secrets.DB_USERNAME }} \
               -Dspring.datasource.password=${{ secrets.DB_PASSWORD }} \
-              /home/ubuntu/app/build/libs/*-SNAPSHOT.jar \
+              /home/ubuntu/app/kk-0.0.1-SNAPSHOT.jar \
               > /home/ubuntu/app/app.log 2>&1 &
